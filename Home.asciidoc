@@ -213,5 +213,95 @@ Aplicando la tabla de conversion para cada uno se obtiene.
 
 **a) 1 MW / 2kW:** Se convierte de MW a kW= 1*10^3 kW; Luego se procede a dividir 1* 10^3 kW / 2kW= ** 500 kW**
 
+* **Capitulo 2 (Floyd)**
+----
+2.¿Cual es la carga en coulombs del núcleo del átomo de cloro?
+----
+
+----
+4. ¿Cuantos electrones se requieren para producir 80µC de carga?
+----
+Convirtiendo de 80µC en C: **80*10^(-6) C**
+
+Reemplazando en la formula de la carga: **Q= (Nº de electrones) / (6.25* 10^18)**== 80*10^(-6)=(Nº de electrones) / (6.25* 10^18)
+
+Despejando el Nº de electrones se obtiene: **5* 10^14 electrones**
+
+----
+6.Se utilizan quinientos joules de energía para mover 100C de carga por un resistor. ¿Cuál es el voltaje a través del resistor?
+----
+Utilizando la formula del voltaje: **V=W / Q**
+
+Reemplazando valores: **V= 500 J / 100 C** 
+
+El resultado es: **5 V** 
+
+----
+8. ¿Cuánta energía utiliza una batería de 12V para mover 2.5 C por un circuito?
+----
+Despejando la formula del voltaje de obtiene: **W= V* Q**
+
+Reemplazando valores: **W= 12V* 2.5C**
+
+La energía que utiliza la batería es: **W= 4.8 J**
+
+----
+10.Determine la corriente la corriente en cada uno de los siguientes casos:
+----
+**a) 75 C en 1s:** Utilizando la formula de la corriente: **I= Q / T**
+
+Reemplazando los valores: **I= 75C / 1s** ; la respuesta es: **75 A**
+
+**b) 10 C en 0.5s:** Utilizando la formula de la corriente: **I= Q / T**
+
+Reemplazando los valores: **I= 10C / 0.5s** ; la respuesta es: **20 A**
+
+**c) 5 C en 2s:** Utilizando la formula de la corriente: **I= Q / T**
+
+Reemplazando los valores: **I= 5C / 2s** ; la respuesta es: **2.5 A**
+
+----
+12.¿Cuanto tiempo requieren 10 C para fluir más allá de un punto si la corriente es de 5 A?
+----
+Despejando el tiempo en la ecuación: **t= Q / I**
+
+Reemplazando valores se obtiene: **t= 10 C/ 5A**
+
+La respuesta es: 2 segundos
+
+----
+14. 5.74* 10^17 electrones fluyen por un alambre en 250 ms. ¿Cuál es la corriente en amperes?
+----
+Convirtiendo el tiempo de mili segundos a segundos se obtiene: **0.25 s**
+
+Se calcula la carga utilizando la formula antes mencionada: **Q= (5.74* 10^17)/ (6.25* 10^18)**; en donde se obtiene: **0.09184 C**
+
+Finalmente, utilizando la formula de la corriente se obtiene: **I= 0.09184 C/ 0.25s**
+
+El resultado final es: **I= 0.36 A**
+
+----
+16.Encuentre la resistencia correspondiente a las siguientes conductancias:
+----
+**a) 0.1 S:** Despejando R de la ecuación: **G= 1 /R**; se obtiene **R= 1 /G**
+
+La respuesta es: **R= 1/ 0.1S** ; R= 10 ohms
+
+**b) 0.5 S:** Despejando R de la ecuación: **G= 1 /R**; se obtiene **R= 1 /G**
+
+La respuesta es: **R= 1/ 0.5S** ; R= 2 ohms
+
+**c) 0.02 S:** Despejando R de la ecuación: **G= 1 /R**; se obtiene **R= 1 /G**
+
+La respuesta es: **R= 1/ 0.02S** ; R= 50 ohms
+
+----
+18.¿En qué principio se basan los generadores eléctricos?
+----
+El generador eléctrico se basa especialmente en la conversión de energía mecánica en energía eléctrica. Cuyo principio es denominado inducción electromagnética.
+
+----
+20. Cierta fuente de corriente proporciona 100mA a 1kΩ de carga. Si la resistencia disminuye a 500Ω. ¿Cuál es la corriente de la carga?
+----
 
 
